@@ -1,0 +1,16 @@
+{
+  "name": "sculta-mcp-http",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18 <25"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "sculta-3d": "0.4.7"
+  }
+}
